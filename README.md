@@ -24,7 +24,7 @@ Giải nén rồi chạy `DashUninstaller.exe`, không cần cài đặt.
 
 ## ⚡ Vì sao chọn DashUninstaller?
 
-- 🪶 **Rất nhẹ:** file tải khoảng 3 MB, chạy trực tiếp, không cần cài đặt
+- 🍃 **Rất nhẹ:** file tải khoảng 3 MB, chạy trực tiếp, không cần cài đặt
 - 🚀 **Xử lý nhanh:** viết bằng Rust, chạy thẳng trên Windows
 - 🧹 **Gọn sạch:** gỡ xong tìm luôn phần còn sót
 
