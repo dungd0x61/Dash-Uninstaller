@@ -1,24 +1,49 @@
+<div align="center">
+
+<img src="images/logo.png" width="112" alt="Logo DashUninstaller">
+
 # DashUninstaller
 
-Trình gỡ cài đặt phần mềm cho Windows, giao diện tiếng Việt và tiếng Anh.
+**Gỡ phần mềm Windows gọn sạch — nhẹ, nhanh, tiếng Việt**
 
-## Tải về
+[![Phiên bản](https://img.shields.io/github/v/release/dunghkjhhlkk1/Dash-Uninstaller?label=phi%C3%AAn%20b%E1%BA%A3n&color=1771c6)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest)
+[![Lượt tải](https://img.shields.io/github/downloads/dunghkjhhlkk1/Dash-Uninstaller/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases)
+![Windows](https://img.shields.io/badge/Windows-64--bit-1d4ed8)
 
-[**Tải bản mới nhất**](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest), giải nén rồi chạy `DashUninstaller.exe`. Không cần cài đặt.
+## [⬇️ Tải bản mới nhất](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest)
 
-## Chức năng
+Giải nén rồi chạy `DashUninstaller.exe`, không cần cài đặt.
 
-- Gỡ phần mềm, sau đó liệt kê file, thư mục và khóa registry còn sót để bạn chọn xóa
-- Bật/tắt chương trình khởi động cùng Windows
-- Gỡ ứng dụng Microsoft Store và tiện ích trình duyệt
-- Theo dõi cài đặt, gỡ cưỡng bức
+<img src="images/giao-dien-sang.png" width="880" alt="Giao diện sáng">
 
-## Lưu ý
+</div>
+
+## ✨ Chức năng
+
+| | |
+|---|---|
+| 🗑️ **Gỡ phần mềm** | Gỡ xong liệt kê file, thư mục, khóa registry còn sót để bạn chọn xóa |
+| 🚀 **Khởi động** | Bật/tắt chương trình chạy cùng Windows |
+| 🛍️ **Microsoft Store** | Gỡ ứng dụng Store |
+| 🧩 **Tiện ích trình duyệt** | Xem và gỡ tiện ích |
+| 👀 **Theo dõi cài đặt** | Ghi lại những gì bộ cài tạo ra để gỡ sạch về sau |
+| 💪 **Gỡ cưỡng bức** | Dọn phần mềm có trình gỡ bị hỏng |
+| 🌗 **Giao diện** | Sáng / tối, tiếng Việt / English |
+
+## 🌙 Giao diện tối
+
+<div align="center">
+<img src="images/giao-dien-toi.png" width="880" alt="Giao diện tối">
+</div>
+
+<sub>Ảnh chụp với dữ liệu mẫu.</sub>
+
+## ⚠️ Lưu ý
 
 - File chưa được ký số nên Windows SmartScreen có thể cảnh báo.
-- Xóa file thừa là xóa hẳn, hãy xem kỹ danh sách trước khi xóa.
+- Xóa file thừa là **xóa hẳn**, hãy xem kỹ danh sách trước khi xóa.
 - Màn Tiện ích trình duyệt gửi mã tiện ích tới cửa hàng Chrome, Edge hoặc Firefox để lấy số sao.
 
 ---
 
-**English:** a Windows uninstaller with leftover cleanup, startup toggles, Store app and browser extension removal. Download from [Releases](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest), unzip and run `DashUninstaller.exe`.
+**English:** a lightweight Windows uninstaller with leftover cleanup, startup toggles, Store app and browser extension removal. Grab it from [Releases](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest), unzip and run `DashUninstaller.exe`.
