@@ -4,23 +4,25 @@
 
 <img src="images/logo.png" width="112" alt="Logo DashUninstaller">
 
-# DashUninstaller
+# DashUninstaller – Phần mềm gỡ cài đặt tận gốc cho Windows
 
 ### ⚡ Siêu nhẹ · Xử lý nhanh · Gỡ gọn sạch
 
 **Chỉ một file, tải khoảng 3 MB, mở là dùng**
 
-[![Phiên bản](https://img.shields.io/github/v/release/dunghkjhhlkk1/Dash-Uninstaller?label=phi%C3%AAn%20b%E1%BA%A3n&color=1771c6)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest)
-[![Lượt tải](https://img.shields.io/github/downloads/dunghkjhhlkk1/Dash-Uninstaller/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases)
+[![Phiên bản](https://img.shields.io/github/v/release/dungd0x61/Dash-Uninstaller?label=phi%C3%AAn%20b%E1%BA%A3n&color=1771c6)](https://github.com/dungd0x61/Dash-Uninstaller/releases/latest)
+[![Lượt tải](https://img.shields.io/github/downloads/dungd0x61/Dash-Uninstaller/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dungd0x61/Dash-Uninstaller/releases)
 ![Windows](https://img.shields.io/badge/Windows-64--bit-1d4ed8)
 
-## [⬇️ Tải bản mới nhất](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest)
+## [⬇️ Tải bản mới nhất](https://github.com/dungd0x61/Dash-Uninstaller/releases/latest)
 
 Giải nén rồi chạy `DashUninstaller.exe`, không cần cài đặt.
 
-<img src="images/giao-dien-sang.png" width="880" alt="Giao diện sáng">
+<img src="images/giao-dien-sang.png" width="880" alt="DashUninstaller, phần mềm gỡ cài đặt cho Windows">
 
 </div>
+
+DashUninstaller giúp gỡ phần mềm trên máy tính Windows và dọn file, thư mục, khóa registry còn sót. App cũng quản lý chương trình khởi động cùng Windows, gỡ ứng dụng Microsoft Store và tiện ích trình duyệt.
 
 ## ⚡ Vì sao chọn DashUninstaller?
 

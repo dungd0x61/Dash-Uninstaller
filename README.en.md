@@ -4,23 +4,25 @@
 
 <img src="images/logo.png" width="112" alt="DashUninstaller logo">
 
-# DashUninstaller
+# DashUninstaller – Clean software uninstaller for Windows
 
 ### ⚡ Super light · Fast · Clean removal
 
 **A single file, about 3 MB to download — just open and use**
 
-[![Version](https://img.shields.io/github/v/release/dunghkjhhlkk1/Dash-Uninstaller?label=version&color=1771c6)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/dunghkjhhlkk1/Dash-Uninstaller/total?label=downloads&color=2dd4bf)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases)
+[![Version](https://img.shields.io/github/v/release/dungd0x61/Dash-Uninstaller?label=version&color=1771c6)](https://github.com/dungd0x61/Dash-Uninstaller/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/dungd0x61/Dash-Uninstaller/total?label=downloads&color=2dd4bf)](https://github.com/dungd0x61/Dash-Uninstaller/releases)
 ![Windows](https://img.shields.io/badge/Windows-64--bit-1d4ed8)
 
-## [⬇️ Download the latest version](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest)
+## [⬇️ Download the latest version](https://github.com/dungd0x61/Dash-Uninstaller/releases/latest)
 
 Unzip and run `DashUninstaller.exe`. No installation needed.
 
-<img src="images/light-en.png" width="880" alt="Light theme">
+<img src="images/light-en.png" width="880" alt="DashUninstaller, a software uninstaller for Windows">
 
 </div>
+
+DashUninstaller removes programs from a Windows PC and cleans up leftover files, folders and registry keys. It also manages startup programs and removes Microsoft Store apps and browser extensions.
 
 ## ⚡ Why DashUninstaller?
 
