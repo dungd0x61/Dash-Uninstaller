@@ -1,6 +1,6 @@
 <div align="center">
 
-**🇻🇳 Tiếng Việt** · [🇬🇧 English](README.en.md)
+**Tiếng Việt** · [English](README.en.md)
 
 <img src="images/logo.png" width="112" alt="Logo DashUninstaller">
 
