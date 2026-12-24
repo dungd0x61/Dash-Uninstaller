@@ -1,5 +1,7 @@
 <div align="center">
 
+**🇻🇳 Tiếng Việt** · [🇬🇧 English](README.en.md)
+
 <img src="images/logo.png" width="112" alt="Logo DashUninstaller">
 
 # DashUninstaller
@@ -51,7 +53,3 @@ Giải nén rồi chạy `DashUninstaller.exe`, không cần cài đặt.
 - Nếu Windows hiện bảng **"Windows protected your PC"**: bấm **More info** → **Run anyway** (app chưa được ký số).
 - Xóa file thừa là **xóa hẳn**, hãy xem kỹ danh sách trước khi xóa.
 - Màn Tiện ích trình duyệt gửi mã tiện ích tới cửa hàng Chrome, Edge hoặc Firefox để lấy số sao.
-
----
-
-**English:** a tiny, fast Windows uninstaller with leftover cleanup, startup toggles, Store app and browser extension removal. Grab it from [Releases](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest), unzip and run `DashUninstaller.exe`.
