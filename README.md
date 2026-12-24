@@ -4,7 +4,9 @@
 
 # DashUninstaller
 
-**Gỡ phần mềm Windows gọn sạch — nhẹ, nhanh, tiếng Việt**
+### ⚡ Siêu nhẹ · Xử lý nhanh · Gỡ gọn sạch
+
+**Chỉ một file, tải khoảng 3 MB, mở là dùng**
 
 [![Phiên bản](https://img.shields.io/github/v/release/dunghkjhhlkk1/Dash-Uninstaller?label=phi%C3%AAn%20b%E1%BA%A3n&color=1771c6)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest)
 [![Lượt tải](https://img.shields.io/github/downloads/dunghkjhhlkk1/Dash-Uninstaller/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases)
@@ -17,6 +19,12 @@ Giải nén rồi chạy `DashUninstaller.exe`, không cần cài đặt.
 <img src="images/giao-dien-sang.png" width="880" alt="Giao diện sáng">
 
 </div>
+
+## ⚡ Vì sao chọn DashUninstaller?
+
+- 🪶 **Rất nhẹ:** file tải khoảng 3 MB, chạy trực tiếp, không cần cài đặt
+- 🚀 **Xử lý nhanh:** viết bằng Rust, chạy thẳng trên Windows
+- 🧹 **Gọn sạch:** gỡ xong tìm luôn phần còn sót
 
 ## ✨ Chức năng
 
@@ -46,4 +54,4 @@ Giải nén rồi chạy `DashUninstaller.exe`, không cần cài đặt.
 
 ---
 
-**English:** a lightweight Windows uninstaller with leftover cleanup, startup toggles, Store app and browser extension removal. Grab it from [Releases](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest), unzip and run `DashUninstaller.exe`.
+**English:** a tiny, fast Windows uninstaller with leftover cleanup, startup toggles, Store app and browser extension removal. Grab it from [Releases](https://github.com/dunghkjhhlkk1/Dash-Uninstaller/releases/latest), unzip and run `DashUninstaller.exe`.
