@@ -48,7 +48,7 @@ Giải nén rồi chạy `DashUninstaller.exe`, không cần cài đặt.
 
 ## ⚠️ Lưu ý
 
-- File chưa được ký số nên Windows SmartScreen có thể cảnh báo.
+- Nếu Windows hiện bảng **"Windows protected your PC"**: bấm **More info** → **Run anyway** (app chưa được ký số).
 - Xóa file thừa là **xóa hẳn**, hãy xem kỹ danh sách trước khi xóa.
 - Màn Tiện ích trình duyệt gửi mã tiện ích tới cửa hàng Chrome, Edge hoặc Firefox để lấy số sao.
 
