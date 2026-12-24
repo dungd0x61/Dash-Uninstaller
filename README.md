@@ -4,7 +4,7 @@
 
 <img src="images/logo.png" width="112" alt="Logo DashUninstaller">
 
-# DashUninstaller – Phần mềm gỡ cài đặt tận gốc cho Windows
+# DashUninstaller – Phần mềm gỡ cài đặt cho Windows
 
 ### ⚡ Siêu nhẹ · Xử lý nhanh · Gỡ gọn sạch
 
@@ -55,3 +55,5 @@ DashUninstaller giúp gỡ phần mềm trên máy tính Windows và dọn file,
 - Nếu Windows hiện bảng **"Windows protected your PC"**: bấm **More info** → **Run anyway** (app chưa được ký số).
 - Xóa file thừa là **xóa hẳn**, hãy xem kỹ danh sách trước khi xóa.
 - Màn Tiện ích trình duyệt gửi mã tiện ích tới cửa hàng Chrome, Edge hoặc Firefox để lấy số sao.
+- Phần mềm xem nhiệt độ CPU, GPU, ổ cứng, RAM và quạt cho Windows | Lightweight hardware monitor
+
