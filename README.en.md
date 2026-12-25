@@ -27,7 +27,7 @@ DashUninstaller removes programs from a Windows PC and cleans up leftover files,
 ## ⚡ Why DashUninstaller?
 
 - 🍃 **Very light:** about 5 MB to download, runs directly, nothing to install
-- 🚀 **Fast:** written in Rust, runs natively on Windows
+- 🚀 **Fast:** runs natively on Windows
 - 🧹 **Clean:** finds leftovers after uninstalling
 
 ## ✨ Features
