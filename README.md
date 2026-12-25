@@ -27,7 +27,7 @@ DashUninstaller giúp gỡ phần mềm trên máy tính Windows và dọn file,
 ## ⚡ Vì sao chọn DashUninstaller?
 
 - 🍃 **Rất nhẹ:** file tải khoảng 5 MB, chạy trực tiếp, không cần cài đặt
-- 🚀 **Xử lý nhanh:** viết bằng Rust, chạy thẳng trên Windows
+- 🚀 **Xử lý nhanh:** chạy thẳng trên Windows
 - 🧹 **Gọn sạch:** gỡ xong tìm luôn phần còn sót
 
 ## ✨ Chức năng
