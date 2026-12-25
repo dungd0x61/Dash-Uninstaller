@@ -35,6 +35,7 @@ DashUninstaller giúp gỡ phần mềm trên máy tính Windows và dọn file,
 | | |
 |---|---|
 | 🗑️ **Gỡ phần mềm** | Gỡ xong liệt kê file, thư mục, khóa registry còn sót để bạn chọn xóa |
+| 💽 **Nhiều ổ cứng** | Tìm phần còn sót trên cả ổ D, E… (không gồm USB, ổ mạng) |
 | 🚀 **Khởi động** | Bật/tắt chương trình chạy cùng Windows |
 | 🛍️ **Microsoft Store** | Gỡ ứng dụng Store |
 | 🧩 **Tiện ích trình duyệt** | Xem và gỡ tiện ích |

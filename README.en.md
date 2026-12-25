@@ -35,6 +35,7 @@ DashUninstaller removes programs from a Windows PC and cleans up leftover files,
 | | |
 |---|---|
 | 🗑️ **Uninstall** | Lists leftover files, folders and registry keys for you to delete |
+| 💽 **Multiple drives** | Finds leftovers on D:, E:… too (USB and network drives excluded) |
 | 🚀 **Startup** | Turn programs that start with Windows on or off |
 | 🛍️ **Microsoft Store** | Remove Store apps |
 | 🧩 **Browser extensions** | View and remove extensions |
