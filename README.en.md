@@ -8,7 +8,7 @@
 
 ### ⚡ Super light · Fast · Clean removal
 
-**A single file, about 3 MB to download — just open and use**
+**A single file, about 5 MB to download — just open and use**
 
 [![Version](https://img.shields.io/github/v/release/dungd0x61/Dash-Uninstaller?label=version&color=1771c6)](https://github.com/dungd0x61/Dash-Uninstaller/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/dungd0x61/Dash-Uninstaller/total?label=downloads&color=2dd4bf)](https://github.com/dungd0x61/Dash-Uninstaller/releases)
@@ -26,7 +26,7 @@ DashUninstaller removes programs from a Windows PC and cleans up leftover files,
 
 ## ⚡ Why DashUninstaller?
 
-- 🍃 **Very light:** about 3 MB to download, runs directly, nothing to install
+- 🍃 **Very light:** about 5 MB to download, runs directly, nothing to install
 - 🚀 **Fast:** written in Rust, runs natively on Windows
 - 🧹 **Clean:** finds leftovers after uninstalling
 
