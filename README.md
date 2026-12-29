@@ -8,7 +8,7 @@
 
 ### ⚡ Siêu nhẹ · Xử lý nhanh · Gỡ gọn sạch
 
-**Chỉ một file, tải khoảng 5 MB, mở là dùng**
+**Chỉ một file, tải khoảng 2 MB, mở là dùng**
 
 [![Phiên bản](https://img.shields.io/github/v/release/dungd0x61/Dash-Uninstaller?label=phi%C3%AAn%20b%E1%BA%A3n&color=1771c6)](https://github.com/dungd0x61/Dash-Uninstaller/releases/latest)
 [![Lượt tải](https://img.shields.io/github/downloads/dungd0x61/Dash-Uninstaller/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dungd0x61/Dash-Uninstaller/releases)
@@ -26,7 +26,7 @@ DashUninstaller giúp gỡ phần mềm trên máy tính Windows và dọn file,
 
 ## ⚡ Vì sao chọn DashUninstaller?
 
-- 🍃 **Rất nhẹ:** file tải khoảng 5 MB, chạy trực tiếp, không cần cài đặt
+- 🍃 **Rất nhẹ:** file tải khoảng 2 MB, chạy trực tiếp, không cần cài đặt
 - 🚀 **Xử lý nhanh:** chạy thẳng trên Windows
 - 🧹 **Gọn sạch:** gỡ xong tìm luôn phần còn sót
 
@@ -41,6 +41,7 @@ DashUninstaller giúp gỡ phần mềm trên máy tính Windows và dọn file,
 | 🧩 **Tiện ích trình duyệt** | Xem và gỡ tiện ích |
 | 👀 **Theo dõi cài đặt** | Ghi lại những gì bộ cài tạo ra để gỡ sạch về sau |
 | 💪 **Gỡ cưỡng bức** | Dọn phần mềm có trình gỡ bị hỏng |
+| 🔄 **Cập nhật** | Bấm một nút là tự tải và mở lại bản mới |
 | 🌗 **Giao diện** | Sáng / tối, tiếng Việt / English |
 
 ## 🌙 Giao diện tối
